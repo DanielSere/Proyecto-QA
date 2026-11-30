@@ -363,7 +363,7 @@ const Login = () => {
             <div className="login-info-content">
               <div className="login-info-row">
                 <span className="login-info-label">Gerencia:</span>
-                <span className="login-info-value">gerencia@banco.com / nuevaGerencia123</span>
+                <span className="login-info-value">gerencia@banco.com / gerencia123</span>
               </div>
               <div className="login-info-row">
                 <span className="login-info-label">Ejecutivo:</span>
