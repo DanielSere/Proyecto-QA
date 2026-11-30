@@ -1,6 +1,13 @@
 # Proyecto-QA
 
-El proyecto programado evaluado se encuentra en el directorio Proyecto-Fase-3, se deben ejecutar los siguientes comandos:
+## Miembros
+
+- Daniel Sequeira Requenes
+- Kevin Alonso Espinoza Barrantes
+- Natalia Sofía Rodríguez Solano
+
+
+## El proyecto programado evaluado se encuentra en el directorio Proyecto-Fase-3, se deben ejecutar los siguientes comandos:
 
 
 > En el directorio backend
