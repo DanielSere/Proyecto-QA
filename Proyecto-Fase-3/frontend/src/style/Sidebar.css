@@ -1,0 +1,133 @@
+
+/* src/components/Sidebar.css */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh; /* Cambiado de 100% a 100vh para ocupar toda la altura */
+  width: 300px;
+  background-color: #f8f9fa;
+  padding: 16px;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar.open {
+  transform: translateX(0);
+}
+
+.sidebar-header {
+  margin-bottom: 16px;
+}
+
+.filters-container {
+  flex: 1; /* Permite que el contenedor de filtros ocupe el espacio disponible */
+  max-height: calc(100vh - 200px); /* Ajustado para dejar espacio a los botones */
+  overflow-y: auto;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-section {
+  margin-bottom: 16px;
+}
+
+.filter-actions {
+  position: sticky;
+  bottom: 0;
+  background-color: #f8f9fa; /* Fondo consistente con el sidebar */
+  padding: 0px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  z-index: 1; /* Asegura que los botones estén encima del contenido desplazable */
+}
+
+.save-filter-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000; /* Mayor que el sidebar para evitar conflictos */
+}
+
+.save-filter-modal .modal-content {
+  background-color: white;
+  border-radius: 8px;
+  width: 500px;
+  max-width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 16px;
+}
+
+.save-filter-modal h3 {
+  margin: 0 0 16px;
+  font-size: 18px;
+}
+
+.save-filter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.save-filter-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.save-filter-form input,
+.save-filter-form textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.save-filter-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.saved-filters-list {
+  margin-top: 16px;
+}
+
+.saved-filters-list h4 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.saved-filter-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.saved-filter-item p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.saved-filter-actions {
+  display: flex;
+  gap: 8px;
+}

@@ -1,0 +1,6 @@
+projectKey=proyecto-qa
+serverUrl=http://localhost:9000
+serverVersion=26.9.0.129388
+dashboardUrl=http://localhost:9000/dashboard?id=proyecto-qa
+ceTaskId=721f39b0-d867-4190-9b24-0f64ed4c3abe
+ceTaskUrl=http://localhost:9000/api/ce/task?id=721f39b0-d867-4190-9b24-0f64ed4c3abe
