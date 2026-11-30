@@ -1,0 +1,12 @@
+{
+  "name": "qa-accesibilidad-rf1-rf6",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test:a11y": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1"
+  }
+}
