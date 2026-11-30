@@ -1,0 +1,130 @@
+
+Running 14 tests using 1 worker
+
+  ✘   1 tests/e2e/rf2-rf7.spec.js:74:1 › RF2-ST-01: sin filtros el número total de contactos es igual al número de registros (3.090) (6.8s)
+  ✓   2 tests/e2e/rf2-rf7.spec.js:78:1 › RF2-ST-02: filtro categórico Admin. muestra 2.253 contactos (suma de campaign) (5.9s)
+  ✓   3 tests/e2e/rf2-rf7.spec.js:84:1 › RF2-ST-03: Admin. y Technician se combinan con OR (3.632 contactos) (6.8s)
+  ✓   4 tests/e2e/rf2-rf7.spec.js:92:1 › RF2-ST-04: excluir Student (doble clic) deja 7.641 contactos (6.6s)
+  ✓   5 tests/e2e/rf2-rf7.spec.js:100:1 › RF2-ST-05: rango de edad 30 a 40 muestra 3.680 contactos (6.3s)
+  ✓   6 tests/e2e/rf2-rf7.spec.js:107:1 › RF2-ST-06: combinación de tres filtros muestra 741 contactos y 16,72 % de conversión (6.8s)
+  ✓   7 tests/e2e/rf2-rf7.spec.js:117:1 › RF2-ST-07: la tabla muestra el mismo número de registros que el dashboard (11.9s)
+  ✓   8 tests/e2e/rf2-rf7.spec.js:127:1 › RF2-ST-08: Limpiar Todo restaura todos los contactos (5.1s)
+  ✓   9 tests/e2e/rf2-rf7.spec.js:132:1 › RF2-ST-09: sin coincidencias el dashboard muestra 0 contactos sin mensajes de error (6.7s)
+  ✘  10 tests/e2e/rf2-rf7.spec.js:141:1 › RF2-ST-10: el dashboard se actualiza al cambiar un filtro, sin pulsar Aplicar Filtros (7.7s)
+  ✓  11 tests/e2e/rf2-rf7.spec.js:148:1 › RF7-ST-01: guardar el filtro actual lo agrega a la lista de filtros guardados (8.8s)
+  ✓  12 tests/e2e/rf2-rf7.spec.js:157:1 › RF7-ST-02: usar un filtro guardado reproduce el resultado original (Admin.) (7.0s)
+  ✓  13 tests/e2e/rf2-rf7.spec.js:164:1 › RF7-ST-03: el historial de consultas registra las consultas realizadas (6.7s)
+  ✘  14 tests/e2e/rf2-rf7.spec.js:171:1 › RF7-ST-04: otra persona usuaria no ve los filtros guardados de gerencia (14.9s)
+
+
+  1) tests/e2e/rf2-rf7.spec.js:74:1 › RF2-ST-01: sin filtros el número total de contactos es igual al número de registros (3.090) 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 3090
+    Received: 7754
+
+      73 |
+      74 | test("RF2-ST-01: sin filtros el número total de contactos es igual al número de registros (3.090)", async () => {
+    > 75 |   expect(num(await total())).toBe(ORACULO.total);
+         |                              ^
+      76 | });
+      77 |
+      78 | test("RF2-ST-02: filtro categórico Admin. muestra 2.253 contactos (suma de campaign)", async () => {
+        at /home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js:75:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/rf2-rf7-RF2-ST-01-sin-filt-db288--número-de-registros-3-090-/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/rf2-rf7-RF2-ST-01-sin-filt-db288--número-de-registros-3-090-/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/rf2-rf7-RF2-ST-01-sin-filt-db288--número-de-registros-3-090-/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/rf2-rf7-RF2-ST-01-sin-filt-db288--número-de-registros-3-090-/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/rf2-rf7.spec.js:141:1 › RF2-ST-10: el dashboard se actualiza al cambiar un filtro, sin pulsar Aplicar Filtros 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 2253
+    Received: 7754
+
+    Call Log:
+    - Timeout 3000ms exceeded while waiting on the predicate
+
+      143 |   await expect.poll(async () => num(await total())).toBe(CONTACTOS.total);
+      144 |   await opcion("Job", "Admin").click();
+    > 145 |   await expect.poll(async () => num(await total()), { timeout: 3000 }).toBe(CONTACTOS.admin);
+          |                                                                        ^
+      146 | });
+      147 |
+      148 | test("RF7-ST-01: guardar el filtro actual lo agrega a la lista de filtros guardados", async () => {
+        at /home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js:145:72
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/rf2-rf7-RF2-ST-10-el-dashb-a3e1d--sin-pulsar-Aplicar-Filtros/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/rf2-rf7-RF2-ST-10-el-dashb-a3e1d--sin-pulsar-Aplicar-Filtros/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/rf2-rf7-RF2-ST-10-el-dashb-a3e1d--sin-pulsar-Aplicar-Filtros/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/rf2-rf7-RF2-ST-10-el-dashb-a3e1d--sin-pulsar-Aplicar-Filtros/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests/e2e/rf2-rf7.spec.js:171:1 › RF7-ST-04: otra persona usuaria no ve los filtros guardados de gerencia 
+
+    Error: expect(locator).not.toContainText(expected) failed
+
+    Locator: locator('.modal-body')
+    Expected substring: not "QA admin"
+    Received string: "Nombre del Filtro:Descripción:Guardar FiltroCancelarFiltros Guardados↻QA adminUsarEliminarQA adminUsarEliminarQA adminUsarEliminar"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "not toContainText" locator('.modal-body') with timeout 5000ms
+      - waiting for locator('.modal-body')
+        14 × locator resolved to <div class="modal-body">…</div>
+           - unexpected value "Nombre del Filtro:Descripción:Guardar FiltroCancelarFiltros Guardados↻QA adminUsarEliminarQA adminUsarEliminarQA adminUsarEliminar"
+
+
+      178 |   await otra.waitForTimeout(1500);
+      179 |   await otra.screenshot({ path: `${process.env.CAPTURAS || "tests/e2e/capturas"}/RF7-ST-04_ejecutivo.png`, fullPage: true });
+    > 180 |   await expect(otra.locator(".modal-body")).not.toContainText("QA admin");
+          |                                                 ^
+      181 |   await otra.close();
+      182 | });
+      183 |
+        at /home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js:180:49
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/rf2-rf7-RF7-ST-04-otra-per-d3aa9-ltros-guardados-de-gerencia/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/rf2-rf7-RF7-ST-04-otra-per-d3aa9-ltros-guardados-de-gerencia/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/rf2-rf7-RF7-ST-04-otra-per-d3aa9-ltros-guardados-de-gerencia/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/rf2-rf7-RF7-ST-04-otra-per-d3aa9-ltros-guardados-de-gerencia/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/rf2-rf7-RF7-ST-04-otra-per-d3aa9-ltros-guardados-de-gerencia/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    tests/e2e/rf2-rf7.spec.js:74:1 › RF2-ST-01: sin filtros el número total de contactos es igual al número de registros (3.090) 
+    tests/e2e/rf2-rf7.spec.js:141:1 › RF2-ST-10: el dashboard se actualiza al cambiar un filtro, sin pulsar Aplicar Filtros 
+    tests/e2e/rf2-rf7.spec.js:171:1 › RF7-ST-04: otra persona usuaria no ve los filtros guardados de gerencia 
+  11 passed (1.9m)

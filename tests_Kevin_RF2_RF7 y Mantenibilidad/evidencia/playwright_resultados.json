@@ -1,0 +1,686 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/home/claude/fase3/Proyecto-Fase-3/frontend/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/home/claude/fase3/Proyecto-Fase-3/frontend/playwright.config.js",
+    "rootDir": "/home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/claude/fase3/Proyecto-Fase-3/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 25000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "tests/e2e/resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "rf2-rf7.spec.js",
+      "file": "rf2-rf7.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "RF2-ST-01: sin filtros el número total de contactos es igual al número de registros (3.090)",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5659,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3090\u001b[39m\nReceived: \u001b[31m7754\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3090\u001b[39m\nReceived: \u001b[31m7754\u001b[39m\n    at /home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js:72:30",
+                    "location": {
+                      "file": "/home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js",
+                      "column": 30,
+                      "line": 72
+                    },
+                    "snippet": "  70 |\n  71 | test(\"RF2-ST-01: sin filtros el número total de contactos es igual al número de registros (3.090)\", async () => {\n> 72 |   expect(num(await total())).toBe(ORACULO.total);\n     |                              ^\n  73 | });\n  74 |\n  75 | test(\"RF2-ST-02: filtro categórico Admin. muestra 2.253 contactos (suma de campaign)\", async () => {"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js",
+                        "column": 30,
+                        "line": 72
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3090\u001b[39m\nReceived: \u001b[31m7754\u001b[39m\n\n  70 |\n  71 | test(\"RF2-ST-01: sin filtros el número total de contactos es igual al número de registros (3.090)\", async () => {\n> 72 |   expect(num(await total())).toBe(ORACULO.total);\n     |                              ^\n  73 | });\n  74 |\n  75 | test(\"RF2-ST-02: filtro categórico Admin. muestra 2.253 contactos (suma de campaign)\", async () => {\n    at /home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js:72:30"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:17:25.900Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/claude/fase3/Proyecto-Fase-3/frontend/test-results/rf2-rf7-RF2-ST-01-sin-filt-db288--número-de-registros-3-090-/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/claude/fase3/Proyecto-Fase-3/frontend/test-results/rf2-rf7-RF2-ST-01-sin-filt-db288--número-de-registros-3-090-/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/claude/fase3/Proyecto-Fase-3/frontend/test-results/rf2-rf7-RF2-ST-01-sin-filt-db288--número-de-registros-3-090-/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js",
+                    "column": 30,
+                    "line": 72
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-7c411c5e3550ce1ee1fe",
+          "file": "rf2-rf7.spec.js",
+          "line": 71,
+          "column": 1
+        },
+        {
+          "title": "RF2-ST-02: filtro categórico Admin. muestra 2.253 contactos (suma de campaign)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5167,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:17:33.074Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-049ae911af6fde2d3b84",
+          "file": "rf2-rf7.spec.js",
+          "line": 75,
+          "column": 1
+        },
+        {
+          "title": "RF2-ST-03: Admin. y Technician se combinan con OR (3.632 contactos)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5984,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:17:38.870Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-07edd348474324dbfce1",
+          "file": "rf2-rf7.spec.js",
+          "line": 81,
+          "column": 1
+        },
+        {
+          "title": "RF2-ST-04: excluir Student (doble clic) deja 7.641 contactos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6201,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:17:44.876Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-bda8a192ab23d24df2d0",
+          "file": "rf2-rf7.spec.js",
+          "line": 89,
+          "column": 1
+        },
+        {
+          "title": "RF2-ST-05: rango de edad 30 a 40 muestra 3.680 contactos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4893,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:17:51.107Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-3d14ccdec7c865d45fbb",
+          "file": "rf2-rf7.spec.js",
+          "line": 97,
+          "column": 1
+        },
+        {
+          "title": "RF2-ST-06: combinación de tres filtros muestra 741 contactos y 16,72 % de conversión",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6828,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:17:56.029Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-9cdcdb96b6cc5279190f",
+          "file": "rf2-rf7.spec.js",
+          "line": 104,
+          "column": 1
+        },
+        {
+          "title": "RF2-ST-07: la tabla muestra el mismo número de registros que el dashboard",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9998,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:18:02.887Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-e2d5538b542166bcace0",
+          "file": "rf2-rf7.spec.js",
+          "line": 114,
+          "column": 1
+        },
+        {
+          "title": "RF2-ST-08: Limpiar Todo restaura todos los contactos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4864,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:18:12.932Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-09dc0222cbbd94d0ce0d",
+          "file": "rf2-rf7.spec.js",
+          "line": 124,
+          "column": 1
+        },
+        {
+          "title": "RF2-ST-09: sin coincidencias el dashboard muestra 0 contactos sin mensajes de error",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5849,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:18:17.859Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-9a6369fb72f33921cb6e",
+          "file": "rf2-rf7.spec.js",
+          "line": 129,
+          "column": 1
+        },
+        {
+          "title": "RF2-ST-10: el dashboard se actualiza al cambiar un filtro, sin pulsar Aplicar Filtros",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6383,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2253\u001b[39m\nReceived: \u001b[31m7754\u001b[39m\n\nCall Log:\n- Timeout 3000ms exceeded while waiting on the predicate",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2253\u001b[39m\nReceived: \u001b[31m7754\u001b[39m\n\nCall Log:\n- Timeout 3000ms exceeded while waiting on the predicate\n    at /home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js:142:72",
+                    "location": {
+                      "file": "/home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js",
+                      "column": 72,
+                      "line": 142
+                    },
+                    "snippet": "  140 |   await expect.poll(async () => num(await total())).toBe(CONTACTOS.total);\n  141 |   await opcion(\"Job\", \"Admin\").click();\n> 142 |   await expect.poll(async () => num(await total()), { timeout: 3000 }).toBe(CONTACTOS.admin);\n      |                                                                        ^\n  143 | });\n  144 |\n  145 | test(\"RF7-ST-01: guardar el filtro actual lo agrega a la lista de filtros guardados\", async () => {"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js",
+                        "column": 72,
+                        "line": 142
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2253\u001b[39m\nReceived: \u001b[31m7754\u001b[39m\n\nCall Log:\n- Timeout 3000ms exceeded while waiting on the predicate\n\n  140 |   await expect.poll(async () => num(await total())).toBe(CONTACTOS.total);\n  141 |   await opcion(\"Job\", \"Admin\").click();\n> 142 |   await expect.poll(async () => num(await total()), { timeout: 3000 }).toBe(CONTACTOS.admin);\n      |                                                                        ^\n  143 | });\n  144 |\n  145 | test(\"RF7-ST-01: guardar el filtro actual lo agrega a la lista de filtros guardados\", async () => {\n    at /home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js:142:72"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:18:23.729Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/claude/fase3/Proyecto-Fase-3/frontend/test-results/rf2-rf7-RF2-ST-10-el-dashb-a3e1d--sin-pulsar-Aplicar-Filtros/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/claude/fase3/Proyecto-Fase-3/frontend/test-results/rf2-rf7-RF2-ST-10-el-dashb-a3e1d--sin-pulsar-Aplicar-Filtros/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/claude/fase3/Proyecto-Fase-3/frontend/test-results/rf2-rf7-RF2-ST-10-el-dashb-a3e1d--sin-pulsar-Aplicar-Filtros/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js",
+                    "column": 72,
+                    "line": 142
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-5babb0994aa020c3ad30",
+          "file": "rf2-rf7.spec.js",
+          "line": 138,
+          "column": 1
+        },
+        {
+          "title": "RF7-ST-01: guardar el filtro actual lo agrega a la lista de filtros guardados",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7733,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:18:31.209Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-41702bdcc0b03485e19f",
+          "file": "rf2-rf7.spec.js",
+          "line": 145,
+          "column": 1
+        },
+        {
+          "title": "RF7-ST-02: usar un filtro guardado reproduce el resultado original (Admin.)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5415,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:18:39.521Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-d77a428bf913712b0bae",
+          "file": "rf2-rf7.spec.js",
+          "line": 154,
+          "column": 1
+        },
+        {
+          "title": "RF7-ST-03: el historial de consultas registra las consultas realizadas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4849,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:18:44.956Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-0f984da9d98db1f3d110",
+          "file": "rf2-rf7.spec.js",
+          "line": 161,
+          "column": 1
+        },
+        {
+          "title": "RF7-ST-04: otra persona usuaria no ve los filtros guardados de gerencia",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 12879,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.modal-body')\nExpected substring: not \u001b[32m\"QA admin\"\u001b[39m\nReceived string: \u001b[31m\"Nombre del Filtro:Descripción:Guardar FiltroCancelarFiltros Guardados↻\u001b[7mQA admin\u001b[27mUsarEliminarQA adminUsarEliminarQA adminUsarEliminar\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"not toContainText\" locator('.modal-body') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.modal-body')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"modal-body\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Nombre del Filtro:Descripción:Guardar FiltroCancelarFiltros Guardados↻QA adminUsarEliminarQA adminUsarEliminarQA adminUsarEliminar\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.modal-body')\nExpected substring: not \u001b[32m\"QA admin\"\u001b[39m\nReceived string: \u001b[31m\"Nombre del Filtro:Descripción:Guardar FiltroCancelarFiltros Guardados↻\u001b[7mQA admin\u001b[27mUsarEliminarQA adminUsarEliminarQA adminUsarEliminar\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"not toContainText\" locator('.modal-body') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.modal-body')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"modal-body\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Nombre del Filtro:Descripción:Guardar FiltroCancelarFiltros Guardados↻QA adminUsarEliminarQA adminUsarEliminarQA adminUsarEliminar\"\u001b[22m\n\n    at /home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js:176:49",
+                    "location": {
+                      "file": "/home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js",
+                      "column": 49,
+                      "line": 176
+                    },
+                    "snippet": "  174 |   await expect(otra.locator(\".modal-body\")).toBeVisible();\n  175 |   await otra.waitForTimeout(1500);\n> 176 |   await expect(otra.locator(\".modal-body\")).not.toContainText(\"QA admin\");\n      |                                                 ^\n  177 |   await otra.close();\n  178 | });\n  179 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js",
+                        "column": 49,
+                        "line": 176
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.modal-body')\nExpected substring: not \u001b[32m\"QA admin\"\u001b[39m\nReceived string: \u001b[31m\"Nombre del Filtro:Descripción:Guardar FiltroCancelarFiltros Guardados↻\u001b[7mQA admin\u001b[27mUsarEliminarQA adminUsarEliminarQA adminUsarEliminar\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"not toContainText\" locator('.modal-body') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.modal-body')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"modal-body\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Nombre del Filtro:Descripción:Guardar FiltroCancelarFiltros Guardados↻QA adminUsarEliminarQA adminUsarEliminarQA adminUsarEliminar\"\u001b[22m\n\n\n  174 |   await expect(otra.locator(\".modal-body\")).toBeVisible();\n  175 |   await otra.waitForTimeout(1500);\n> 176 |   await expect(otra.locator(\".modal-body\")).not.toContainText(\"QA admin\");\n      |                                                 ^\n  177 |   await otra.close();\n  178 | });\n  179 |\n    at /home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js:176:49"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T09:18:49.829Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/claude/fase3/Proyecto-Fase-3/frontend/test-results/rf2-rf7-RF7-ST-04-otra-per-d3aa9-ltros-guardados-de-gerencia/test-failed-1.png"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/claude/fase3/Proyecto-Fase-3/frontend/test-results/rf2-rf7-RF7-ST-04-otra-per-d3aa9-ltros-guardados-de-gerencia/test-failed-2.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/claude/fase3/Proyecto-Fase-3/frontend/test-results/rf2-rf7-RF7-ST-04-otra-per-d3aa9-ltros-guardados-de-gerencia/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/claude/fase3/Proyecto-Fase-3/frontend/test-results/rf2-rf7-RF7-ST-04-otra-per-d3aa9-ltros-guardados-de-gerencia/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/claude/fase3/Proyecto-Fase-3/frontend/tests/e2e/rf2-rf7.spec.js",
+                    "column": 49,
+                    "line": 176
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "af358db1ed424a4fa2ce-5157364c48de37b3b11c",
+          "file": "rf2-rf7.spec.js",
+          "line": 168,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-27T09:17:25.205Z",
+    "duration": 98084.038,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}
