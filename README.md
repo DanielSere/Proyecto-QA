@@ -13,4 +13,4 @@ El proyecto programado evaluado se encuentra en el directorio Proyecto-Fase-3, s
 - npm install
 - npm run dev
 
-En este repositorio se encuentran almacenadas las preubas de los requerimientos del proyecto programado evaluado con sus respectivas guias de como ejecutarlas.
+En este repositorio se encuentran almacenadas las pruebas de los requerimientos del proyecto programado evaluado con sus respectivas guias de como ejecutarlas.
